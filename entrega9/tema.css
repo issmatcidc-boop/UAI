@@ -1,0 +1,174 @@
+:root {
+  --noche: #11152b;
+  --panel: #141d32;
+  --linea: #354960;
+  --mar: #b8c5ff;
+  --luz: #a5ecd7;
+  --texto: #edf5f8;
+  --tenue: #bfcedc;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse at 75% 0%, #243654, transparent 65%),
+    linear-gradient(#b8c5ff10 1px, transparent 1px),
+    linear-gradient(90deg, #b8c5ff10 1px, transparent 1px);
+}
+
+main {
+  background: #0c1526;
+  border-width: 2px;
+  border-color: #8799d9;
+  box-shadow: 0 0 32px #6977bc33;
+}
+
+h1 {
+  font-size: clamp(1.55rem, 5vw, 2.85rem);
+  margin-block: 12px 8px;
+  text-shadow: 3px 3px #285658;
+}
+
+.subtitulo {
+  margin-bottom: 14px;
+  color: var(--texto);
+  font-size: clamp(1.26rem, 3vw, 1.65rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.proyecto {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: clamp(14px, 3vw, 30px);
+  align-items: center;
+}
+
+.boton {
+  color: #10262a;
+  box-shadow: 3px 3px 0 #37676c;
+}
+
+.boton:hover { background: #cefaec; }
+.boton.secundario { box-shadow: 3px 3px 0 #434d7c; }
+.boton.secundario:hover { background: #252e53; }
+.acciones .boton { padding-inline: 10px; }
+
+.visor {
+  overflow: hidden;
+  background: #0d1b2d;
+  border: 1px solid var(--linea);
+  border-radius: 10px;
+}
+
+.portal {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 6 / 5;
+  background: #112838;
+}
+
+.portal img {
+  position: absolute;
+  width: 335%;
+  height: auto;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -42%);
+}
+
+.portal::after {
+  position: absolute;
+  inset: 12px;
+  border: 1px solid #a5ecd75c;
+  border-radius: 5px;
+  content: "";
+  pointer-events: none;
+}
+
+.visor figcaption {
+  margin: 0;
+  padding: 8px 14px;
+  border-top: 1px solid var(--linea);
+}
+
+.panel {
+  border-color: var(--linea);
+  box-shadow: 3px 3px 0 #242f4c;
+}
+
+.epocas {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  list-style: none;
+  margin-top: 5px;
+  padding: 0;
+}
+
+.epocas li {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  min-width: 0;
+  border: 1px solid var(--linea);
+  border-top: 2px solid var(--epoca);
+  border-radius: 7px;
+  background: #0c1729;
+}
+
+.cambrico { --epoca: #a5ecd7; }
+.carbonifero { --epoca: #cddf98; }
+.jurasico { --epoca: #f1cea0; }
+.pleistoceno { --epoca: #cadef4; }
+
+.epocas img {
+  display: block;
+  width: 160%;
+  height: auto;
+  margin: -23% 0 -22% -44%;
+}
+
+.epoca-texto {
+  position: relative;
+  min-height: 102px;
+  padding: 8px 10px 10px;
+  background: #0c1729;
+}
+
+.epoca-texto h3 { color: var(--epoca); }
+.epoca-texto p { font-size: .94rem; line-height: 1.35; }
+.epoca-texto p + p { margin-top: 4px; }
+
+.pasos kbd {
+  margin-inline-end: .19em;
+  padding: .08em .24em;
+  border: 1px solid var(--linea);
+  border-radius: 3px;
+  color: var(--texto);
+  font-size: .82em;
+}
+
+.proceso {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.referencias {
+  margin: 0;
+  padding-left: 1.25rem;
+  overflow-wrap: anywhere;
+}
+
+.referencias a { color: var(--mar); }
+
+@media (max-width: 760px) {
+  .proyecto, .proceso { grid-template-columns: 1fr; }
+  .visor { max-width: 510px; }
+  .portal { aspect-ratio: 5 / 4; }
+  .epocas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 340px) {
+  .epocas { grid-template-columns: 1fr; }
+}

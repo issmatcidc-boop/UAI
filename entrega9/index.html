@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explora en 360° cuatro ecosistemas de la historia de la vida desde la estación temporal de CRONOS.">
+  <title>Stage 9 · CRONOS | Taller de Interfaces</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../estilos-etapas.css">
+  <link rel="stylesheet" href="./tema.css">
+</head>
+<body>
+  <nav class="navegacion" aria-label="Volver">
+    <a class="boton secundario" href="../index.html">← PORTAFOLIO</a>
+  </nav>
+  <main>
+    <header class="proyecto">
+      <div class="presentacion">
+        <p class="etiqueta">STAGE 9 · REALIDAD VIRTUAL</p>
+        <h1>CRONOS</h1>
+        <p class="subtitulo">Viaje por la historia de la vida</p>
+        <p>Desde una estación temporal, viaja del océano cámbrico a la estepa helada del Pleistoceno. Recorre cada entorno en 360°, sigue a sus organismos y abre sus fichas de campo.</p>
+        <div class="acciones">
+          <a class="boton" href="./demo/index.html">ABRIR EXPERIENCIA</a>
+          <a class="boton secundario" href="./ficha-tecnica.html">FICHA TÉCNICA</a>
+        </div>
+      </div>
+      <figure class="visor">
+        <div class="portal">
+          <img src="./capturas/estacion.png" width="1440" height="900" alt="Portal circular iluminado en la estación temporal de CRONOS." fetchpriority="high">
+        </div>
+        <figcaption>Estación temporal · Punto de partida</figcaption>
+      </figure>
+    </header>
+    <section class="panel itinerario" aria-labelledby="destinos">
+      <h2 id="destinos">Cuatro destinos</h2>
+      <ol class="epocas">
+        <li class="cambrico">
+          <img src="./capturas/cambrico.png" width="1440" height="900" alt="Anomalocaris y un trilobite bajo los rayos de luz del océano." loading="lazy">
+          <div class="epoca-texto">
+            <h3>Cámbrico</h3>
+            <p>Hace 508 millones de años</p>
+            <p>Océano primitivo</p>
+          </div>
+        </li>
+        <li class="carbonifero">
+          <img src="./capturas/carbonifero.png" width="1440" height="900" alt="Bosque pantanoso con helechos y agua somera." loading="lazy">
+          <div class="epoca-texto">
+            <h3>Carbonífero</h3>
+            <p>Hace 310 millones de años</p>
+            <p>Bosque pantanoso</p>
+          </div>
+        </li>
+        <li class="jurasico">
+          <img src="./capturas/jurasico.png" width="1440" height="900" alt="Un estegosaurio y un braquiosaurio entre las coníferas." loading="lazy">
+          <div class="epoca-texto">
+            <h3>Jurásico</h3>
+            <p>Hace 150 millones de años</p>
+            <p>Valle boscoso</p>
+          </div>
+        </li>
+        <li class="pleistoceno">
+          <img src="./capturas/pleistoceno.png" width="1440" height="900" alt="Fauna de la estepa fría en un paisaje nevado." loading="lazy">
+          <div class="epoca-texto">
+            <h3>Pleistoceno</h3>
+            <p>Hace 30.000 años</p>
+            <p>Estepa fría</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+    <section class="panel" aria-labelledby="uso">
+      <h2 id="uso">Cómo explorar</h2>
+      <ol class="pasos">
+        <li><strong>Elige una época.</strong> En la estación temporal, selecciona un período. Pulsa <strong>Estación</strong> para cambiar de destino.</li>
+        <li><strong>Recorre el entorno.</strong> Arrastra con el mouse para mirar y usa <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> para moverte. Pulsa los puntos luminosos o elige un nombre del panel para abrir una ficha.</li>
+        <li><strong>Activa el ambiente.</strong> Usa <strong>Sonido</strong> para escuchar cada ecosistema. Con un visor y navegador compatibles con WebXR, elige <strong>Entrar en VR</strong>.</li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>

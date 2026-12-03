@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ficha técnica, proceso de modelado y referencias visuales de CRONOS.">
+  <title>Ficha técnica · CRONOS | Taller de Interfaces</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../estilos-etapas.css">
+  <link rel="stylesheet" href="./tema.css">
+</head>
+<body>
+  <nav class="navegacion" aria-label="Volver">
+    <a class="boton secundario" href="./index.html">← STAGE 9</a>
+  </nav>
+  <main>
+    <header class="presentacion">
+      <p class="etiqueta">STAGE 9 · CRONOS</p>
+      <h1>Ficha técnica</h1>
+      <p>Estación temporal y cuatro ecosistemas navegables, con organismos animados y fichas de campo.</p>
+    </header>
+    <section class="panel" aria-labelledby="produccion">
+      <h2 id="produccion">Cómo se construyó</h2>
+      <div class="proceso">
+        <div>
+          <h3>Meshy y Blender</h3>
+          <p>Se usaron referencias anatómicas desde varias vistas para generar modelos en Meshy. En Blender se ajustaron las mallas y se prepararon ciclos de movimiento para integrarlos en formato GLB.</p>
+        </div>
+        <div>
+          <h3>A-Frame y Three.js</h3>
+          <p>La estación y los hábitats se cargan dentro de la misma experiencia. Se reutilizan geometrías para la vegetación y las rocas, y se generan el relieve, las partículas y la iluminación en el navegador.</p>
+        </div>
+        <div>
+          <h3>Web Audio</h3>
+          <p>Cada ambiente se sintetiza en tiempo real. El sonido comienza silenciado y se activa desde la interfaz.</p>
+        </div>
+      </div>
+    </section>
+    <section class="panel" aria-labelledby="referencias">
+      <h2 id="referencias">Referencias y créditos</h2>
+      <p>Las edades son aproximadas. El color, la escala, los movimientos y la distribución de los organismos se adaptaron a la exploración.</p>
+      <ul class="referencias">
+        <li><a href="https://burgess-shale.rom.on.ca/fossils/">Royal Ontario Museum · Fósiles de Burgess Shale</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Anomalocaris_canadensis_-_reconstruction_-_MUSE.jpg">Reconstrucción de <i>Anomalocaris canadensis</i></a>, Matteo De Stefano / MUSE · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Olenoides_serratus_3d.jpg">Reconstrucción de <i>Olenoides serratus</i></a>, Oleg Kuznetsov / 3depix · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Marrella_splendens_reconstruction_by_Haug_et_al.png">Reconstrucción de <i>Marrella splendens</i></a>, Haug y colaboradores · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101a1d">
+  <meta name="description" content="Una expedición inmersiva por cuatro ecosistemas de la historia de la vida.">
+  <title>CRONOS — Viaje por la historia de la vida</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://aframe.io/releases/1.7.1/aframe.min.js"></script>
+  <script defer src="assets/models/cambrian-ambient.js"></script>
+  <script defer src="src/scenery.js"></script>
+  <script defer src="src/animals.js"></script>
+  <script defer src="src/cambrian-models.js"></script>
+  <script defer src="src/app.js"></script>
+</head>
+<body>
+  <main id="app" data-view="station">
+    <a-scene id="scene" embedded renderer="antialias: true; colorManagement: true" light="defaultLightsEnabled: false" xr-mode-ui="enabled: false" loading-screen="backgroundColor: #101a1d; dotsColor: #9fe6cf">
+      <a-entity id="rig" position="0 0 0">
+        <a-camera id="camera" position="0 1.65 0" look-controls="pointerLockEnabled: false" wasd-controls="acceleration: 14">
+          <a-entity id="vr-cursor" visible="false" raycaster="enabled: false; objects: .hotspot, .portal-button" position="0 0 -1" geometry="primitive: ring; radiusInner: 0.012; radiusOuter: 0.019" material="color: #c3fff3; shader: flat; opacity: 0.9"></a-entity>
+        </a-camera>
+        <a-entity laser-controls="hand: left" raycaster="objects: .hotspot, .portal-button"></a-entity>
+        <a-entity laser-controls="hand: right" raycaster="objects: .hotspot, .portal-button"></a-entity>
+      </a-entity>
+      <a-entity id="mouse-cursor" cursor="rayOrigin: mouse; fuse: false" raycaster="objects: .hotspot, .portal-button"></a-entity>
+      <a-entity id="world"></a-entity>
+    </a-scene>
+
+    <div class="hud">
+      <button id="home-button" class="brand" type="button" aria-label="Volver a la estación"><span class="brand-mark" aria-hidden="true"></span><span>CRONOS<small>VIAJE POR LA HISTORIA DE LA VIDA</small></span></button>
+      <div class="hud-actions">
+        <button id="sound-toggle" class="utility-button" type="button" aria-label="Activar sonido" aria-pressed="false"><span>SONIDO</span><span class="sound-state">OFF</span></button>
+        <button id="vr-toggle" class="utility-button" type="button">ENTRAR EN VR</button>
+      </div>
+    </div>
+
+    <section id="welcome" class="welcome glass">
+      <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span> ESTACIÓN TEMPORAL</div>
+      <h1>Cuatro mundos<br><em>del pasado.</em></h1>
+      <p>De los mares del Cámbrico a la estepa helada. Elige un período y explora las especies que lo habitaron.</p>
+      <button class="primary-button" id="begin-button" type="button">Iniciar expedición <span aria-hidden="true">↗</span></button>
+    </section>
+
+    <section id="destination-panel" class="destination-panel glass" aria-label="Elegir período">
+      <div class="panel-heading">ELIGE UN PERÍODO</div>
+      <div id="destination-list" class="destination-list"></div>
+    </section>
+
+    <section id="period-card" class="period-card glass" hidden>
+      <button id="back-button" class="back-button" type="button"><span aria-hidden="true">←</span> Estación</button>
+      <div class="eyebrow" id="period-kicker"></div>
+      <h2 id="period-title"></h2>
+      <div class="period-date" id="period-date"></div>
+      <p id="period-summary"></p>
+      <details id="period-details">
+        <summary>Sobre este período</summary>
+        <p id="period-fact"></p>
+      </details>
+      <div class="field-label" aria-hidden="true">ORGANISMOS</div>
+      <div id="organism-list" class="organism-list" aria-label="Organismos del período"></div>
+    </section>
+
+    <aside id="organism-card" class="organism-card glass" hidden aria-live="polite">
+      <button id="close-organism" class="close-button" type="button" aria-label="Cerrar ficha">×</button>
+      <div class="eyebrow">FICHA DE CAMPO</div><h3 id="organism-name"></h3><p id="organism-description"></p>
+    </aside>
+
+    <div id="scene-caption" class="scene-caption" hidden><span class="caption-line"></span><span id="scene-caption-text"></span></div>
+    <div id="controls-hint" class="controls-hint" hidden>Arrastra para mirar <span>·</span> Pulsa un punto para abrir su ficha <span>·</span> WASD para caminar</div>
+    <div id="transition" class="transition"><div class="transition-orbit"></div><span>DESPLAZAMIENTO TEMPORAL</span></div>
+    <div id="toast" class="toast" role="status"></div>
+    <p id="scene-error" class="scene-error glass" role="alert" hidden>No se pudo cargar la escena 3D. Revisa la conexión a internet y vuelve a abrir CRONOS en un navegador con WebGL.</p>
+  </main>
+</body>
+</html>
