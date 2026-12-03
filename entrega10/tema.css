@@ -53,6 +53,33 @@ h1 { text-shadow: 3px 3px #245654; }
 .modos li + li { margin-top: .6rem; }
 .panel .acciones { margin-top: 4px; }
 
+.enlace-guia {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--luz);
+    text-underline-offset: .22em;
+}
+
+.video-guia {
+    margin: 0 0 .9rem;
+    scroll-margin-top: 1rem;
+}
+
+.video-guia video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--linea);
+    border-radius: 10px;
+    background: #081922;
+}
+
+.video-guia figcaption {
+    margin: .5rem 0 0;
+    color: var(--tenue);
+}
+
 .proceso {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
