@@ -1,21 +1,46 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="es">
 <head>
-  <script src="https://cdn.jsdelivr.net/npm/p5@2.3.2/lib/p5.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/p5.sound@0.4.1/dist/p5.sound.min.js"></script>
-
-
-
-  <link rel="stylesheet" type="text/css" href="style.css">
-  <meta charset="utf-8" />
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stage 1 · Electrodoméstico | Taller de Interfaces</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../estilos-etapas.css">
+  <link rel="stylesheet" href="../portadas-iniciales.css">
 </head>
-
-<body>
+<body class="portada-inicial electrodomestico">
+  <nav class="navegacion" aria-label="Volver"><a class="boton secundario" href="../">PORTAFOLIO</a></nav>
   <main>
+    <header class="proyecto">
+      <div class="presentacion">
+        <p class="etiqueta">STAGE 1 · ELECTRODOMÉSTICO</p>
+        <h1>Interfaces de microondas</h1>
+        <p>Un catálogo interactivo que compara tres propuestas de interfaz para un microondas: analógica, digital y táctil.</p>
+        <div class="acciones">
+          <a class="boton entrada" href="./experiencia.html">ABRIR CATÁLOGO</a>
+          <a class="boton secundario" href="./ficha-tecnica.html">FICHA TÉCNICA</a>
+        </div>
+      </div>
+      <figure class="imagen-proyecto">
+        <img src="./portada_0.png" alt="Microondas Monolith Compact con perillas doradas para potencia y tiempo." fetchpriority="high">
+        <figcaption>Propuesta Monolith Compact · interfaz analógica.</figcaption>
+      </figure>
+    </header>
+    <section class="panel" aria-labelledby="uso">
+      <h2 id="uso">Cómo probarlo</h2>
+      <ol class="pasos"><li><strong>Elige una propuesta.</strong> Entra al catálogo y pulsa «Ver especificaciones y UI» bajo uno de los tres modelos.</li><li><strong>Revisa la interfaz.</strong> Observa el despiece y compara los controles de entrada con las respuestas de salida del sistema.</li><li><strong>Compara los modelos.</strong> Usa «Volver al catálogo» para pasar de la versión analógica a la digital o la táctil.</li></ol>
+      <p class="nota">El catálogo está diseñado para explorarse en computador con mouse.</p>
+    </section>
+    <section class="panel" aria-labelledby="recursos">
+      <h2 id="recursos">Material del proyecto</h2>
+      <p>La ficha técnica explica qué se analiza en cada propuesta y reúne los archivos visuales del proyecto.</p>
+      <div class="acciones">
+        <a class="boton secundario" href="https://github.com/issmatcidc-boop/UAI/tree/main/entrega1" target="_blank" rel="noopener noreferrer">VER CÓDIGO</a>
+        <a class="boton secundario" href="./explotada_0.png" target="_blank" rel="noopener noreferrer">VER DESPIECE</a>
+      </div>
+    </section>
   </main>
-  <script src="sketch.js"></script>
 </body>
-
 </html>
