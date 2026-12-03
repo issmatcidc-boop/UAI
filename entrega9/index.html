@@ -10,8 +10,9 @@
   <link rel="stylesheet" href="./tema.css">
 </head>
 <body>
-  <nav class="navegacion" aria-label="Volver">
+  <nav class="navegacion navegacion-cronos" aria-label="Taller y recursos">
     <a class="boton secundario" href="../index.html">← PORTAFOLIO</a>
+    <a class="boton secundario" href="./ficha-tecnica.html">FICHA TÉCNICA</a>
   </nav>
   <main>
     <header class="proyecto">
@@ -20,10 +21,10 @@
         <h1>CRONOS</h1>
         <p class="subtitulo">Viaje por la historia de la vida</p>
         <p>Desde una estación temporal, viaja del océano cámbrico a la estepa helada del Pleistoceno. Recorre cada entorno en 360°, sigue a sus organismos y abre sus fichas de campo.</p>
-        <div class="acciones">
+        <nav class="acciones" aria-label="Accesos de CRONOS">
           <a class="boton" href="./demo/index.html">ABRIR EXPERIENCIA</a>
-          <a class="boton secundario" href="./ficha-tecnica.html">FICHA TÉCNICA</a>
-        </div>
+          <a class="boton secundario" href="#video">VER VIDEO</a>
+        </nav>
       </div>
       <figure class="visor">
         <div class="portal">
@@ -32,6 +33,18 @@
         <figcaption>Estación temporal · Punto de partida</figcaption>
       </figure>
     </header>
+    <section class="panel presentacion-video" id="video" aria-labelledby="video-titulo">
+      <div class="encabezado-video">
+        <h2 id="video-titulo">Video de presentación</h2>
+        <p>Visita los cuatro ecosistemas y descubre cómo navegar desde la estación temporal, consultar fichas de campo y activar el modo VR.</p>
+      </div>
+      <video controls preload="none" playsinline width="1600" height="900"
+        poster="./video/portada.jpg" aria-labelledby="video-titulo">
+        <source src="./video/cronos-presentacion.mp4" type="video/mp4">
+        <track kind="captions" label="Español" srclang="es" src="./video/cronos-es.vtt" default>
+        <p><a href="./video/cronos-presentacion.mp4">Abrir el video en formato MP4</a></p>
+      </video>
+    </section>
     <section class="panel itinerario" aria-labelledby="destinos">
       <h2 id="destinos">Cuatro destinos</h2>
       <ol class="epocas">

@@ -15,6 +15,13 @@ body {
     linear-gradient(90deg, #b8c5ff10 1px, transparent 1px);
 }
 
+.navegacion-cronos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+}
+
 main {
   background: #0c1526;
   border-width: 2px;
@@ -94,6 +101,31 @@ h1 {
 .panel {
   border-color: var(--linea);
   box-shadow: 3px 3px 0 #242f4c;
+}
+
+.presentacion-video {
+  scroll-margin-block-start: 16px;
+  gap: 16px;
+}
+
+.encabezado-video {
+  display: grid;
+  gap: 6px;
+}
+
+.presentacion-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #07131f;
+  border: 1px solid var(--linea);
+  border-radius: 8px;
+}
+
+.presentacion-video video:focus-visible {
+  outline: 3px solid var(--luz);
+  outline-offset: 4px;
 }
 
 .epocas {
