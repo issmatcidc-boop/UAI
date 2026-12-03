@@ -1,6 +1,6 @@
-# Miniarcade: propuesta de actualización
+# Stage 11: Evolución del Miniarcade
 
-Propuesta para el examen final del Taller de Diseño de Interfaces, diciembre de 2026. Evoluciona el controlador de **Misterios por todas partes** sin cambiar su distribución de cinco botones y un deslizador.
+Propuesta de mejora para el examen final del Taller de Diseño de Interfaces, diciembre de 2026. Evoluciona el controlador de **Misterios por todas partes** sin cambiar su distribución de cinco botones y un deslizador. Se presenta como un proyecto independiente en Stage 11; [Entrega 5 conserva el Miniarcade original](../entrega5/).
 
 ## Concepto y objetivos
 
@@ -49,7 +49,7 @@ Desde la raíz del repositorio:
 python -m http.server 8768
 ```
 
-Abrir `http://localhost:8768/entrega5/actualizacion/`. No abrir el HTML mediante `file://`, ya que el navegador puede bloquear los archivos GLB y JSON.
+Abrir `http://localhost:8768/entrega11/`. No abrir el HTML mediante `file://`, ya que el navegador puede bloquear los archivos GLB y JSON.
 
 Arrastrar el modelo para girar, usar sus botones de vista o la rueda para acercar. Seleccionar Inicio o un personaje reproduce la secuencia una vez y mantiene su última pose. Una nueva selección interrumpe la anterior. Se respeta la preferencia de movimiento reducido mostrando directamente la pose final. Hay imágenes estáticas de referencia si el navegador no puede mostrar WebGL.
 
@@ -109,7 +109,7 @@ El juego, el video del prototipo y el sketch actual permanecen en sus carpetas a
 - [Documentación del módulo LCDWIKI](https://www.lcdwiki.com/2.4inch_SPI_Module_ILI9341_SKU:MSP2402): resolución, dimensiones y niveles de señal.
 - [Ficha oficial del Arduino Uno R3](https://store.arduino.cc/products/arduino-uno-rev3): memoria y alimentación.
 - [API de model-viewer](https://modelviewer.dev/docs/): textura de Canvas para la pantalla simulada.
-- [Construcción del prototipo](../index.html#construction): fotografías de materiales, soldadura e impresión.
+- [Construcción del prototipo](../entrega5/index.html#construction): fotografías de materiales, soldadura e impresión.
 - [Video funcional del prototipo](https://youtu.be/XxRsVFVHQQ8).
 
 Datos revisados el 3 de diciembre de 2026. El examen contempla una propuesta de evolución; la fabricación e integración física se plantean en el plan.
