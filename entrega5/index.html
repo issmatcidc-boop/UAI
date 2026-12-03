@@ -218,6 +218,9 @@
             border: 1px solid var(--neon-mint);
         }
         .file-link-secondary:hover { color: #000; background: var(--neon-mint); }
+        .upgrade-link { display: block; margin: 0 0 28px; padding: 15px 18px; color: var(--neon-mint); border: 1px solid var(--neon-mint); border-radius: 6px; background: #10212e; text-align: center; font: .65rem/1.9 'Press Start 2P', monospace; text-decoration: none; box-shadow: 3px 3px 0 var(--neon-violet); }
+        .upgrade-link:hover { background: #174b54; }
+        .upgrade-preview img { position: relative; z-index: 11; max-height: 420px; object-fit: contain; background: #c5c9cf; }
         a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
 
         .media { margin: 20px 0 0; }
@@ -334,6 +337,8 @@
             <h1>STAGE 5: MINIARCADE</h1>
             <p class="stage-tag">--- SYSTEM TYPE · MANDO FÍSICO CON ARDUINO ---</p>
         </header>
+
+        <a class="upgrade-link" href="./actualizacion/">VER PROPUESTA DE ACTUALIZACIÓN · MODELO 360° Y PANTALLA</a>
 
         <section class="stage-card" aria-labelledby="hardware">
             <h2 id="hardware">1. EL MANDO ARCADE</h2>
@@ -473,6 +478,15 @@
             <div class="file-links">
                 <a class="file-btn file-link-secondary" href="https://youtu.be/XxRsVFVHQQ8" target="_blank" rel="noopener noreferrer">VER EN YOUTUBE</a>
             </div>
+        </section>
+        <section class="stage-card" aria-labelledby="upgrade">
+            <h2 id="upgrade">6. PROPUESTA DE ACTUALIZACIÓN</h2>
+            <p>La siguiente versión incorpora una pantalla con animaciones de personajes, un botón START grande, un mango para el deslizador y una carcasa desmontable con la identidad del juego.</p>
+            <figure class="media upgrade-preview">
+                <img src="./actualizacion/assets/propuesta.webp" width="1000" height="1000" loading="lazy" alt="Propuesta del mini-arcade azul y turquesa con pantalla, botones grandes y laterales ilustrados.">
+                <figcaption>Propuesta de mejora para el examen final. Incluye diagnóstico, modelo 360°, simulación de pantalla y plan de implementación.</figcaption>
+            </figure>
+            <div class="file-links"><a class="file-btn" href="./actualizacion/">EXPLORAR LA PROPUESTA</a></div>
         </section>
     </main>
 </body>

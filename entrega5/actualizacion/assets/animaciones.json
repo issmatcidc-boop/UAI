@@ -1,0 +1,62 @@
+[
+  {
+    "id": "inicio",
+    "name": "CAMIONETA",
+    "src": "./assets/inicio.png",
+    "width": 96,
+    "height": 64,
+    "columns": 4,
+    "frames": 12,
+    "frameMs": 110
+  },
+  {
+    "id": "scooby",
+    "name": "SCOOBY",
+    "src": "./assets/scooby.png",
+    "width": 64,
+    "height": 64,
+    "columns": 4,
+    "frames": 8,
+    "frameMs": 145
+  },
+  {
+    "id": "shaggy",
+    "name": "SHAGGY",
+    "src": "./assets/shaggy.png",
+    "width": 64,
+    "height": 64,
+    "columns": 4,
+    "frames": 8,
+    "frameMs": 145
+  },
+  {
+    "id": "vilma",
+    "name": "VILMA",
+    "src": "./assets/vilma.png",
+    "width": 64,
+    "height": 64,
+    "columns": 4,
+    "frames": 8,
+    "frameMs": 145
+  },
+  {
+    "id": "daphne",
+    "name": "DAPHNE",
+    "src": "./assets/daphne.png",
+    "width": 64,
+    "height": 64,
+    "columns": 4,
+    "frames": 8,
+    "frameMs": 145
+  },
+  {
+    "id": "fred",
+    "name": "FRED",
+    "src": "./assets/fred.png",
+    "width": 64,
+    "height": 64,
+    "columns": 4,
+    "frames": 8,
+    "frameMs": 145
+  }
+]
