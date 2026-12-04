@@ -114,7 +114,7 @@
     const player={x:130,y:0,width:58,height:76,isShooting:false,shootTimer:0};
     const obstacle={x:1200,y:0,width:62,height:62,speed:4.2,active:false,theme:null};
     const laserBeam={active:false,timer:0};
-    const AUDIO_MAP={septiembre:new Audio('LaConsentida.wav'),navidad:new Audio('ItsTime.wav'),halloween:new Audio('ThisIsHalloween.wav'),anonuevo:new Audio('AnoNuevo.wav')};
+    const AUDIO_MAP={septiembre:new Audio('./audio/LaConsentida.wav'),navidad:new Audio('./audio/ItsTime.wav'),halloween:new Audio('./audio/ThisIsHalloween.wav'),anonuevo:new Audio('./audio/AnoNuevo.wav')};
     const scoreValEl=document.getElementById('score-val'),statusBanner=document.getElementById('status-banner'),bannerTitle=document.getElementById('banner-title'),bannerMsg=document.getElementById('banner-msg'),rulesBox=document.getElementById('rules-box'),startBtn=document.getElementById('start-btn'),pauseBtn=document.getElementById('pause-btn');
     const optionBtns={septiembre:document.getElementById('btn-septiembre'),navidad:document.getElementById('btn-navidad'),halloween:document.getElementById('btn-halloween'),anonuevo:document.getElementById('btn-anonuevo')};
     function resizeCanvases(){const r=wrapper.getBoundingClientRect();fwCanvas.width=canvas.width=r.width;fwCanvas.height=canvas.height=r.height;GROUND_Y=canvas.height-38;player.y=GROUND_Y;obstacle.y=GROUND_Y-obstacle.height;}

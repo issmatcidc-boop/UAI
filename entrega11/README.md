@@ -100,7 +100,7 @@ Estimación después de recibir componentes; compra e impresión dependen de dis
 
 ## Estructura
 
-`index.html`: presentación; `style.css`: estética y adaptación a celular; `propuesta.js`: animaciones y textura del TFT; `assets/`: GLB, imágenes, atlas y manifiesto de animaciones; `vendor/`: visor y licencia.
+`index.html`: presentación; `style.css`: estética y adaptación a celular; `propuesta.js`: animaciones y textura del TFT; `assets/modelos/`: modelo GLB; `assets/`: imágenes, atlas y manifiesto de animaciones; `vendor/`: visor y licencia.
 
 El juego, el video del prototipo y el sketch actual permanecen en sus carpetas anteriores. Los renders corresponden al modelo editado en Blender; las ilustraciones de montaje y las pegatinas son propuestas visuales generadas. No se atribuyen pruebas físicas aún no realizadas.
 

@@ -17,3 +17,21 @@ Repositorio dedicado a los proyectos y entregas del curso Taller de Interfaces.
 * **Stage 9:** [CRONOS](./entrega9/), viaje inmersivo por cuatro ecosistemas prehistóricos desde una estación temporal. Incluye exploración en 360°, fichas de campo y sonido ambiental.
 * **Stage 10:** [Fosa de Atacama](./entrega10/), expedición científica interactiva inspirada en JCATE 2026. Incluye la guía de uso, la ficha técnica y la demo estable 7.1.
 * **Stage 11:** [Evolución del Miniarcade](./entrega11/), propuesta de mejora del controlador de Entrega 5. Incluye diagnóstico, rediseño físico, modelo 360°, simulación de pantalla y plan de trabajo.
+
+## Audios, videos y modelos 3D
+
+Cada entrega conserva sus recursos dentro de su propia carpeta. Al mover un recurso se actualizan también sus enlaces en la experiencia y su documentación.
+
+| Entrega | Audios | Videos | Modelos 3D |
+| --- | --- | --- | --- |
+| 2 · Experiencia sonora | [`entrega2/audio/`](./entrega2/audio/) | — | — |
+| 4 · Sonificación | [`entrega4/audio/`](./entrega4/audio/) | — | — |
+| 5 · Miniarcade | Sonido generado en el juego | [Presentación en YouTube](https://youtu.be/XxRsVFVHQQ8) | — |
+| 6 · Faro Morse | — | [`entrega6/video/`](./entrega6/video/) | — |
+| 7 · MediaPipe | — | [`entrega7/video/`](./entrega7/video/) | — |
+| 8 · Interacción 3D | — | [`entrega8/video/`](./entrega8/video/) | La experiencia enlazada gestiona sus propios recursos |
+| 9 · CRONOS | Ambiente generado en la experiencia | [`entrega9/video/`](./entrega9/video/) | [`entrega9/demo/assets/models/`](./entrega9/demo/assets/models/) |
+| 10 · Fosa de Atacama | [`entrega10/demo/narracion/`](./entrega10/demo/narracion/) | [`entrega10/video/`](./entrega10/video/) | [`entrega10/demo/modelos/`](./entrega10/demo/modelos/) |
+| 11 · Evolución del Miniarcade | — | Animaciones generadas desde los atlas de imágenes | [`entrega11/assets/modelos/`](./entrega11/assets/modelos/) |
+
+Los modelos de CRONOS terminados en `.glb.js` contienen los datos 3D que carga la demo; se conservan junto a sus créditos. En Fosa de Atacama, `modelos/biologia/` contiene los organismos animados y `modelos/entorno/` el fondo marino. Las versiones antiguas de los modelos que ya no usa la demo se retiraron del árbol actual y siguen disponibles en el historial de Git.

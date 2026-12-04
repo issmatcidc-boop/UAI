@@ -57,7 +57,7 @@ async function loadVehicle() {
       console.warn("Se usó la cabina de respaldo.",error);
     });
     try {
-      const {scene:terrain}=await loader.loadAsync("./entorno/fondo.glb");
+      const {scene:terrain}=await loader.loadAsync("./modelos/entorno/fondo.glb");
       const surface=terrain.getObjectByName("Fondo_hadal");
       if(!surface?.isMesh) throw new Error("Falta la superficie del terreno");
       terrain.traverse(node=>{if(node.isMesh) node.receiveShadow=true;});

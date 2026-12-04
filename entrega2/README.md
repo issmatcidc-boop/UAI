@@ -26,4 +26,4 @@ Abrir la portada en GitHub Pages y pulsar **ABRIR JUEGO**. Para una revisión lo
 
 HTML, CSS y JavaScript. Canvas 2D dibuja al personaje, los objetos y los fuegos artificiales. Los elementos Audio reproducen los archivos WAV de cada celebración y canvas-confetti aporta los efectos de acierto.
 
-Las imágenes y los archivos originales permanecen en esta carpeta. La portada sirve de entrada y la ficha documenta el uso; el código de la experiencia conserva sus controles y recursos. El acceso «Volver a la portada» permite regresar desde la experiencia.
+Las melodías WAV están en `audio/` y la imagen original permanece en la raíz de esta entrega. La portada sirve de entrada y la ficha documenta el uso; el código de la experiencia conserva sus controles y recursos. El acceso «Volver a la portada» permite regresar desde la experiencia.
